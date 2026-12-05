@@ -10,11 +10,11 @@
 | Location | Mun. Cluj-Napoca |
 | Website | [https://www.msg-systems.ro](https://www.msg-systems.ro) |
 | Careers | [https://www.msg-systems.ro/en/careers/job-offerings/](https://www.msg-systems.ro/en/careers/job-offerings/) |
-| Last Scraped | 2026-12-04 |
+| Last Scraped | 2026-12-05 |
 
 ## Current Job Listings (13)
 
-_Generated: 2026-12-04T14:21:27.092Z_
+_Generated: 2026-12-05T15:14:53.446Z_
 
 ### SAP Solution Expert
 
