@@ -7,14 +7,14 @@
 | CIF | 24415960 |
 | Brand | .msg |
 | Status | activ |
-| Location | Cluj-Napoca |
+| Location | Mun. Cluj-Napoca |
 | Website | [https://www.msg-systems.ro](https://www.msg-systems.ro) |
 | Careers | [https://www.msg-systems.ro/en/careers/job-offerings/](https://www.msg-systems.ro/en/careers/job-offerings/) |
-| Last Scraped | 2026-12-28 |
+| Last Scraped | 2026-12-29 |
 
 ## Current Job Listings (13)
 
-_Generated: 2026-12-28T15:39:11.631Z_
+_Generated: 2026-12-29T14:35:36.110Z_
 
 ### SAP Solution Expert
 
